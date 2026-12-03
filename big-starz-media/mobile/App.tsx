@@ -78,7 +78,7 @@ export default function App() {
   }
 
   return (
-    <LinearGradient colors={["#0a0a12", "1a1030", "#0a0a12"]} style={{ flex: 1 }}>
+    <LinearGradient colors={["#0a0a12", "#1a1030", "#0a0a12"]} style={{ flex: 1 }}>
       <StatusBar barStyle="light-content" />
       <SafeAreaView style={styles.safe}>
         <Header tab={tab} />

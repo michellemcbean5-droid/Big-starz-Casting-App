@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Big Starz Media",
+    "slug": "big-starz-media",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a0a12",
+    "splash": {
+      "backgroundColor": "#0a0a12",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bigstarzmedia.app"
+    },
+    "android": {
+      "package": "com.bigstarzmedia.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a12"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "extra": {
+      "adminEmail": "",
+      "adminPassword": ""
+    }
+  }
+}
